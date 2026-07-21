@@ -7,7 +7,7 @@
 самолетов между собой и преобразование в/из словаря для работы с JSON.
 """
 
-from typing import Optional, Dict, Any
+from typing import Any, Dict, Optional
 
 
 class Aeroplane:

@@ -11,16 +11,18 @@
 """
 
 import json
-import pytest
-from unittest.mock import patch, MagicMock
-from src.models import Aeroplane
-from src.api_client import FlightAPI
-from src.storage import JSONStorage
+from unittest.mock import MagicMock, patch
 
+import pytest
+
+from src.api_client import FlightAPI
+from src.models import Aeroplane
+from src.storage import JSONStorage
 
 # =============================================================================
 # ТЕСТЫ ДЛЯ models.py (Класс Aeroplane)
 # =============================================================================
+
 
 class TestAeroplaneCreation:
     """Тесты создания объекта Aeroplane."""
@@ -85,7 +87,6 @@ class TestAeroplaneComparison:
         plane1 = Aeroplane("A1", "USA", 200.0, 5000.0)
         plane2 = Aeroplane("A2", "UK", 300.0, 10000.0)
         assert plane1.is_faster_than(plane2) is False
-
 
     def test_sorting_by_altitude(self) -> None:
         """Проверяет сортировку самолетов по высоте через __lt__."""
@@ -284,7 +285,6 @@ class TestJSONStorageDelete:
 
 class TestJSONStorageFileOperations:
     """Тесты работы с файлом."""
-
 
     def test_file_contains_valid_json(self, temp_json_file: str, sample_plane: Aeroplane) -> None:
         """Файл содержит валидный JSON."""

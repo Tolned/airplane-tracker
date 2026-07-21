@@ -11,8 +11,8 @@
 Точка входа программы — блок if __name__ == "__main__".
 """
 
-import sys
 import os
+import sys
 from typing import List
 
 # Добавляем корень проекта в путь для импортов

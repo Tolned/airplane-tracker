@@ -8,9 +8,10 @@
       в заданном воздушном пространстве.
 """
 
-import requests
 from abc import ABC, abstractmethod
-from typing import List, Dict, Any, Optional
+from typing import Any, Dict, List, Optional
+
+import requests
 
 
 class BaseAPI(ABC):

@@ -1,0 +1,20 @@
+[flake8]
+max-line-length = 120
+exclude =
+    .venv,
+    .git,
+    __pycache__,
+    data,
+    test_results,
+    .pytest_cache,
+    htmlcov,
+    build,
+    dist,
+    *.egg-info
+ignore =
+    E501,
+    W503,
+    E203
+per-file-ignores =
+    src/main.py: E402
+    tests/test_project.py: E501

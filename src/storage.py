@@ -5,7 +5,8 @@
 import json
 import os
 from abc import ABC, abstractmethod
-from typing import List, Any, Dict
+from typing import Any, Dict, List
+
 from src.models import Aeroplane
 
 
